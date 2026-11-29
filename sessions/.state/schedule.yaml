@@ -1,4 +1,4 @@
-generated_at: '2026-11-28T23:25:53Z'
+generated_at: '2026-11-29T05:59:59Z'
 next_session:
   finance:
     start: '2026-11-30T08:30:00Z'
@@ -20,10 +20,18 @@ next_session:
     end: '2026-12-09T10:30:00Z'
 breaks: []
 classes_by_date:
-  '2026-11-28': []
   '2026-11-29': []
   '2026-11-30':
   - course_id: finance
     course_name: Finance
     start: '2026-11-30T08:30:00Z'
     end: '2026-11-30T11:15:00Z'
+  '2026-12-01':
+  - course_id: communication-skills
+    course_name: Communication Skills
+    start: '2026-12-01T00:45:00Z'
+    end: '2026-12-01T03:30:00Z'
+  - course_id: international-economics
+    course_name: International Economics
+    start: '2026-12-01T08:30:00Z'
+    end: '2026-12-01T11:15:00Z'
