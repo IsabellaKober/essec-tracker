@@ -1,4 +1,4 @@
-generated_at: '2026-12-07T12:47:38Z'
+generated_at: '2026-12-08T04:01:17Z'
 next_session:
   business-law:
     start: '2026-12-08T05:00:00Z'
@@ -11,11 +11,6 @@ next_session:
     end: '2026-12-10T10:30:00Z'
 breaks: []
 classes_by_date:
-  '2026-12-07':
-  - course_id: marketing-research
-    course_name: Marketing Research
-    start: '2026-12-07T08:30:00Z'
-    end: '2026-12-07T10:30:00Z'
   '2026-12-08':
   - course_id: business-law
     course_name: Business Law
@@ -26,3 +21,8 @@ classes_by_date:
     course_name: Cost & Budgets
     start: '2026-12-09T08:30:00Z'
     end: '2026-12-09T10:30:00Z'
+  '2026-12-10':
+  - course_id: finance
+    course_name: Finance
+    start: '2026-12-10T08:30:00Z'
+    end: '2026-12-10T10:30:00Z'
