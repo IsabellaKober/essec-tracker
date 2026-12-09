@@ -1,4 +1,4 @@
-generated_at: '2026-12-08T17:46:58Z'
+generated_at: '2026-12-09T03:20:13Z'
 next_session:
   cost-budgets:
     start: '2026-12-09T08:30:00Z'
@@ -8,11 +8,6 @@ next_session:
     end: '2026-12-10T10:30:00Z'
 breaks: []
 classes_by_date:
-  '2026-12-08':
-  - course_id: business-law
-    course_name: Business Law
-    start: '2026-12-08T05:00:00Z'
-    end: '2026-12-08T06:30:00Z'
   '2026-12-09':
   - course_id: cost-budgets
     course_name: Cost & Budgets
@@ -23,3 +18,4 @@ classes_by_date:
     course_name: Finance
     start: '2026-12-10T08:30:00Z'
     end: '2026-12-10T10:30:00Z'
+  '2026-12-11': []
