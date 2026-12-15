@@ -1,4 +1,4 @@
-generated_at: '2026-12-14T09:27:30Z'
+generated_at: '2026-12-15T09:37:11Z'
 next_session:
   chinese:
     start: '2027-01-13T05:00:00Z'
@@ -8,6 +8,6 @@ next_session:
     end: '2027-01-13T11:15:00Z'
 breaks: []
 classes_by_date:
-  '2026-12-14': []
   '2026-12-15': []
   '2026-12-16': []
+  '2026-12-17': []
