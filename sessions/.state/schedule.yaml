@@ -1,4 +1,4 @@
-generated_at: '2026-12-15T09:37:11Z'
+generated_at: '2026-12-16T05:38:40Z'
 next_session:
   chinese:
     start: '2027-01-13T05:00:00Z'
@@ -6,8 +6,11 @@ next_session:
   finance:
     start: '2027-01-13T08:30:00Z'
     end: '2027-01-13T11:15:00Z'
+  communication-skills:
+    start: '2027-01-15T05:00:00Z'
+    end: '2027-01-15T07:45:00Z'
 breaks: []
 classes_by_date:
-  '2026-12-15': []
   '2026-12-16': []
   '2026-12-17': []
+  '2026-12-18': []
